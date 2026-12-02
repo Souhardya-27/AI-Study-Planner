@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+sqlalchemy
+openai
+langgraph
+langchain-core
+langchain-openai
+google-genai
+langchain-google-genai
